@@ -416,13 +416,14 @@ img {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  position: relative;
 }
 .ux-content .topics-content .category {
   width: fit-content;
   margin-left: 0px;
   position: sticky;
-  top: 10px;
+  z-index: 8;
+  top: 0px;
+  align-self: flex-start;
 }
 .ux-content .topics-content .category .trending {
   border: 5px solid #000000;
